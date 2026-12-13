@@ -1,10 +1,10 @@
 # Hw_4_Cloud
 
-4 балла
+## 4 балла
 ```
 homework4_ipr.png
 ```
-6 баллов
+## 6 баллов
 ```
 network.png - скриншот сети
 subnetwork.png - скриншот сети
